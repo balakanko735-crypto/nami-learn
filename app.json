@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "NAMI LEARN",
+    "slug": "nami-learn",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.namilearn.education",
+      "versionCode": 2,
+      "permissions": []
+    },
+    "extra": {
+      "projectStage": "accessibility-learning-engine-prototype",
+      "sponsorStatus": "proposed-not-approved"
+    }
+  }
+}
